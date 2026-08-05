@@ -1587,6 +1587,21 @@ p.lead{
     box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
 }
 
+.publication-item {
+    background: linear-gradient(180deg, rgba(42, 30, 28, 0.96), rgba(20, 16, 16, 0.96));
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 107, 107, 0.18);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.publication-item:hover {
+    border-color: rgba(255, 107, 107, 0.36);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
+}
+
 .leadership-header {
     display: flex;
     justify-content: space-between;
@@ -1613,11 +1628,46 @@ p.lead{
 }
 
 .role-title {
-    font-family: 'kegisiko', cursive;
+    font-family: 'Inter';
     font-size: 1.1rem;
     color: #ff6b6b;
     margin: 8px 0 16px 0;
     font-weight: normal;
+}
+
+.publication-summary {
+    margin: 8px 0 16px 0;
+    color: rgba(214, 207, 192, 0.9);
+    line-height: 1.7;
+}
+
+.publication-link {
+    color: #ff6b6b;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.publication-link:hover {
+    color: #ffd166;
+}
+
+.publication-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.pub-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(255, 107, 107, 0.1);
+    border: 1px solid rgba(255, 107, 107, 0.22);
+    color: #ffd2d2;
+    font-size: 0.85rem;
+    letter-spacing: 0.01em;
 }
 
 .activity-list {
